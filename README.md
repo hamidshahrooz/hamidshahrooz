@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @hamidnodehi
+- 👋 Hi, I’m @hamidshahrooz
 - 👀 I’m interested in application development, computer vision, deep learning, etc.
-- 📫 hamid.nodehi@gmail.com
+- 📫 hamidshahroooz@gmail.com
 
 <!---
 hamidnodehi/hamidnodehi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
